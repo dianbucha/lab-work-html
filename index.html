@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Apps</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+</head>
+<body>
+
+<header class="header">
+    <div class="container header__inner">
+        <div class="logo"><img src="img\logo.png"></div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container hero__inner">
+        <div class="hero__content">
+            <h1 class="hero__title animate__animated animate__fadeInDown">Мы Вам поможем,
+                даже если Вы этого не хотите!</h1>
+            <p class="hero__text">Наша компания сама создаст для Вас дизайн,
+                нарисует картинки и напишет код. Вам останется только оплатить счет! 😉</p>
+            <button class="btn btn--yellow animate__animated animate__swing">Готов заказать...</button>
+        </div>
+        <div class="hero__image">
+            <img src="img\header-img.png" alt="Смартфон с сайтом Fashion Talk" class="phone-img animate__animated animate__fadeInUp">
+        </div>
+    </div>
+</section>
+
+<section class="features">
+    <div class="container">
+        <h2 class="features__title">Что Вам необходимо? <img src="img\f6.png"></h2>
+        <div class="features__list">
+            <div class="feature-card">
+                <img src="img\f3.png" alt="Карандаш" class="feature-icon">
+                <h3 class="feature-title">Что-то важное!</h3>
+                <p class="feature-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit</p>
+            </div>
+            <div class="feature-card">
+                <img src="img\f4.png" alt="Лампочка" class="feature-icon">
+                <h3 class="feature-title">А может быть это?</h3>
+                <p class="feature-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit</p>
+            </div>
+            <div class="feature-card">
+            <div class="feature-card">
+                <img src="img\f5.png" alt="Флажок" class="feature-icon">
+                <h3 class="feature-title">Возможно, и это тоже!!!</h3>
+                <p class="feature-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit</p>
+            </div>  
+         </div>  
+     </div>  
+</section>         
+
+<section class="form-section">
+    <div class="container">
+        <h2>Форма заказа обратного звонка</h2>
+        <form action="#" method="post" class="contact-form" id="mainForm">
+            <input type="text" name="name" placeholder="Ваше имя (не admin123)" required minlength="2" pattern="[А-Яа-яЁё\s]+" title="Только русские буквы и пробелы">
+            <input type="email" name="email" placeholder="E-mail (рабочий)" required>
+            <input type="tel" name="phone" placeholder="Телефон (мы не спамим!)" required pattern="\+7\s?[$]{0,1}9[0-9]{2}[$]{0,1}\s?\d{3}[-]{0,1}\d{2}[-]{0,1}\d{2}" title="Формат: +7 (9XX) XXX-XX-XX">
+            <textarea name="message" rows="4" placeholder="Расскажите о вашей IT-боли..." required></textarea>
+            <button type="submit" class="btn-submit">Спасите мой бизнес!</button>
+        </form>
+    </div>
+</section>
+
+<section class="subscribe-section">
+    <div class="container">
+        <h2>Подпишитесь на нашу рассылку</h2>
+        <form id="subscribeForm">
+            <input type="text" id="subName" placeholder="Имя" required>
+            <input type="email" id="subEmail" placeholder="E-mail" required>
+            <select id="subTopic" required>
+                <option value="">Выберите тему рассылки</option>
+                <option value="news">Новости компании</option>
+                <option value="promo">Акции и скидки</option>
+                <option value="tech">Технические обновления</option>
+            </select>
+            <button type="button" class="btn-submit" onclick="validateSubscribe()">Подписаться</button>
+        </form>
+        <div id="resultBox"></div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container footer-content">
+        <p>© Все на этом сайте защищено</p>
+        <p>Багфикс.ру - Чиним то, что другие сломали (и то, что сломали сами)</p>
+    </div>
+</footer>
+<script src="script.js"></script>
+</body>
